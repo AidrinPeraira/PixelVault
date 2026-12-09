@@ -4,15 +4,18 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "pnpm --filter @pixelvault/client dev & pnpm --filter @pixelvault/server start:dev",
-    "dev:client": "pnpm --filter @pixelvault/client dev",
-    "dev:server": "pnpm --filter @pixelvault/server start:dev",
-    "build": "pnpm run build:client && pnpm run build:server",
-    "build:client": "pnpm --filter @pixelvault/client build",
-    "build:server": "pnpm --filter @pixelvault/server build",
-    "start": "pnpm --filter @pixelvault/client start & pnpm --filter @pixelvault/server start:prod",
+    "dev": "turbo dev",
+    "dev:client": "turbo dev --filter=@pixelvault/client",
+    "dev:server": "turbo dev --filter=@pixelvault/server",
+    "build": "turbo build",
+    "build:client": "turbo build --filter=@pixelvault/client",
+    "build:server": "turbo build --filter=@pixelvault/server",
+    "start": "pnpm --filter @pixelvault/client start & pnpm --filter @pixelvault/server start",
     "start:client": "pnpm --filter @pixelvault/client start",
-    "start:server": "pnpm --filter @pixelvault/server start:prod"
+    "start:server": "pnpm --filter @pixelvault/server start",
+    "lint": "turbo lint",
+    "format": "turbo format",
+    "check-types": "turbo check-types"
   },
   "keywords": [],
   "author": "",
@@ -24,5 +27,8 @@
       "onFail": "download"
     }
   },
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "turbo": "^2.11.14"
+  }
 }
