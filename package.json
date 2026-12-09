@@ -1,0 +1,28 @@
+{
+  "name": "PixelVault",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "pnpm --filter @pixelvault/client dev & pnpm --filter @pixelvault/server start:dev",
+    "dev:client": "pnpm --filter @pixelvault/client dev",
+    "dev:server": "pnpm --filter @pixelvault/server start:dev",
+    "build": "pnpm run build:client && pnpm run build:server",
+    "build:client": "pnpm --filter @pixelvault/client build",
+    "build:server": "pnpm --filter @pixelvault/server build",
+    "start": "pnpm --filter @pixelvault/client start & pnpm --filter @pixelvault/server start:prod",
+    "start:client": "pnpm --filter @pixelvault/client start",
+    "start:server": "pnpm --filter @pixelvault/server start:prod"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.5.3",
+      "onFail": "download"
+    }
+  },
+  "type": "module"
+}
