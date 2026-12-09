@@ -10,6 +10,8 @@
     "build": "turbo build",
     "build:client": "turbo build --filter=@pixelvault/client",
     "build:server": "turbo build --filter=@pixelvault/server",
+    "build:shared": "turbo build --filter=@pixelvault/shared",
+    "dev:shared": "turbo dev --filter=@pixelvault/shared",
     "start": "pnpm --filter @pixelvault/client start & pnpm --filter @pixelvault/server start",
     "start:client": "pnpm --filter @pixelvault/client start",
     "start:server": "pnpm --filter @pixelvault/server start",
